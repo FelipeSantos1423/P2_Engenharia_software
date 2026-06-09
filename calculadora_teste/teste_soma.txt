@@ -1,0 +1,12 @@
+Caso de teste: Somar números inteiros
+Resumo: Este caso deve verificar a soma de dois números inteiros
+
+-Pré-Condição: -
+
+*Entradas: 
+            v1 = 2
+            v2 = 2
+
+Ação: Informar o valor de v1 e v2, selecionar a operação de soma.
+
+Resultado: s = 4   
